@@ -1,5 +1,9 @@
 # DreamLake CI/CT evidence
 
+> **This action moved to [`dreamlake-ai/cicd-evidence`](https://github.com/dreamlake-ai/cicd-evidence).**
+> Workflows that use `dreamlake-ai/cict-evidence@v1` keep working, but it gets no more changes.
+> Use `dreamlake-ai/cicd-evidence@v1` in new workflows; the inputs are the same.
+
 Keeps what a GitHub Actions job produced (videos, metrics, summaries) on the
 job's **DreamLake CI/CT** run page, when the job runs on a DreamLake GPU
 machine (`runs-on: blacksmith-4vcpu-gpu-rtx5090-ubuntu-2404`).
